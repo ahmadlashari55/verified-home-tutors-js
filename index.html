@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verified Home Tutors Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📘 Verified Home Tutors Finder</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Find Tutors</a>
+      <a href="#">Become a Tutor</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="search">
+      <h2>Find a Tutor</h2>
+      <input type="text" id="subjectInput" placeholder="Search by subject...">
+      <input type="text" id="areaInput" placeholder="Search by area...">
+      <button onclick="searchTutors()">Search</button>
+    </section>
+
+    <section class="results" id="results">
+      <h2>Available Tutors</h2>
+      <div id="tutorList"></div>
+    </section>
+
+    <section class="verify">
+      <h2>📑 Tutor Verification</h2>
+      <form id="verifyForm">
+        <input type="text" placeholder="Full Name" required><br>
+        <input type="file" accept=".jpg,.png,.pdf" required><br>
+        <button type="submit">Upload Documents</button>
+      </form>
+      <p id="verifyMessage"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Verified Home Tutors Finder</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
